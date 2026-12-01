@@ -205,22 +205,22 @@
 
 <div class="topbar">
   <div><span class="dot">●</span> STATUS: ACTIVE <span class="blink">_</span></div>
-  <div>LOG_ID: HV-2026-07-18</div>
+  <div>LOG_ID: HV-2026-12-01</div>
 </div>
 
 <div class="wrap">
   <section class="hero">
-    <div class="eyebrow">Security Researcher · B.Tech CSE, IIIT Pune · 3rd Year</div>
+    <div class="eyebrow">Cybersecurity Student · B.Tech CSE, IIIT Pune · 3rd Year</div>
     <h1>Harshita Verma builds, breaks, and <span class="accent">documents</span> systems.</h1>
-    <p class="hero-sub">Third-year CS undergrad focused on offensive &amp; defensive security — Active Directory attack paths, SIEM detection, and reproducible lab research anchored to peer-reviewed methodology.</p>
+    <p class="hero-sub">Third-year CS undergrad focused on offensive &amp; defensive security — Active Directory attack paths, SIEM detection, multi-agent LLM security, and lab work informed by published research.</p>
 
     <div class="hero-meta">
       <a href="mailto:harshita.v.work@gmail.com">harshita.v.work@gmail.com</a>
       <a href="tel:+918630063248">+91-8630063248</a>
       <a href="https://github.com/harshiys" target="_blank" rel="noopener">GitHub</a>
-      <a href="#" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="#" target="_blank" rel="noopener">TryHackMe</a>
-      <a href="#" target="_blank" rel="noopener">LeetCode</a>
+      <a href="https://www.linkedin.com/in/harshita-verma18/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://tryhackme.com/p/0416blink" target="_blank" rel="noopener">TryHackMe</a>
+      <a href="https://leetcode.com/u/harshiyss/" target="_blank" rel="noopener">LeetCode</a>
     </div>
 
     <div class="terminal">
@@ -261,7 +261,19 @@
         <div class="pill-row">
           <span class="pill">Python</span><span class="pill">C</span><span class="pill">C++</span><span class="pill">Java</span>
           <span class="pill">VirtualBox</span><span class="pill">Windows Server 2019</span><span class="pill">Ubuntu Server</span>
-          <span class="pill">MySQL</span><span class="pill">Git / GitHub</span>
+          <span class="pill">MySQL</span><span class="pill">Google Colab</span><span class="pill">Hugging Face</span><span class="pill">Weights &amp; Biases</span><span class="pill">Git / GitHub</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>AI &amp; LLM Security</h3>
+        <div class="pill-row">
+          <span class="pill">LoRA/PEFT Backdoor Detection</span><span class="pill">LLM Red Teaming</span><span class="pill">Prompt Injection Analysis</span><span class="pill">Multi-Agent Security</span><span class="pill">Runtime Trust Modeling</span><span class="pill">MITRE ATLAS</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>ML &amp; Data Analysis</h3>
+        <div class="pill-row">
+          <span class="pill">Scikit-learn</span><span class="pill">NumPy</span><span class="pill">SciPy</span><span class="pill">Pandas</span><span class="pill">Spectral Analysis</span><span class="pill">SVD</span><span class="pill">Graph Analysis</span>
         </div>
       </div>
     </div>
@@ -281,11 +293,11 @@
       <div class="phase-list">
         <div class="phase">
           <div class="phase-tag">Setup</div>
-          <div class="phase-body">Architected a <b>segmented Active Directory environment</b> on an isolated VirtualBox internal network, replicating enterprise AD infrastructure for offensive and defensive research.</div>
+          <div class="phase-body">Built an <b>Active Directory environment</b> on an isolated VirtualBox internal network, replicating enterprise AD infrastructure for offensive and defensive research.</div>
         </div>
         <div class="phase">
           <div class="phase-tag">Exploit — AD</div>
-          <div class="phase-body">Executed a <b>Kerberoasting attack</b>: registered a service account SPN, acquired a Kerberos TGS-REP ticket as a low-privilege domain user, and cracked the hash offline with Hashcat in <b>6 seconds</b> — zero detection signature on the DC.</div>
+          <div class="phase-body">Executed a <b>Kerberoasting attack</b>: registered a service account SPN, acquired a Kerberos TGS-REP ticket as a low-privilege domain user, and cracked the hash offline with Hashcat in <b>6 seconds</b> — no Kerberoasting evidence observed in the lab logs.</div>
         </div>
         <div class="phase">
           <div class="phase-tag">Lateral Move</div>
@@ -297,19 +309,19 @@
         </div>
         <div class="phase">
           <div class="phase-tag">Hardening</div>
-          <div class="phase-body">Rotated the service account password, enabled audit policies, enforced <b>LDAP Channel Binding</b>, and verified least-privilege group membership across all domain accounts.</div>
+          <div class="phase-body">Reset the service account to a strong passphrase, enabled logon audit policies, enforced <b>LDAP Channel Binding</b>, and verified least privilege for the user and service accounts.</div>
         </div>
       </div>
       <div class="case-foot">
         <div class="paper-ref">Methodology replicated from <span class="accent">Mokhtar et al., 2022 — MDPI Electronics</span></div>
-        <a class="case-link" href="https://github.com/harshiys" target="_blank" rel="noopener">→ View on GitHub</a>
+        <a class="case-link" href="https://github.com/harshiys/Active-Directory-Attack-Defense-Lab" target="_blank" rel="noopener">→ View on GitHub</a>
       </div>
     </div>
 
     <div class="case">
       <div class="case-head">
         <div>
-          <h3>Cybersecurity Lab Simulation</h3>
+          <h3>CVE-2007-2447 Exploitation &amp; SIEM Detection Lab</h3>
           <div class="ref">REF// LAB-SIM-001 · Kali Linux (attacker) · Metasploitable 2 (target) · Ubuntu + Wazuh</div>
         </div>
         <span class="badge crit">CVE-2007-2447 Exploited</span>
@@ -325,16 +337,40 @@
         </div>
         <div class="phase">
           <div class="phase-tag">Detection</div>
-          <div class="phase-body">Configured Wazuh to monitor agent logs and generate real-time alerts, mapping detected activity to <b>MITRE ATT&CK T1190</b> and <b>T1059</b>.</div>
+          <div class="phase-body">Set up <b>agentless syslog forwarding</b> from Metasploitable 2 to Wazuh and reviewed alerts and their MITRE ATT&amp;CK mappings.</div>
         </div>
         <div class="phase">
           <div class="phase-tag">Documentation</div>
-          <div class="phase-body">Documented the full attack lifecycle — recon with Nmap, exploitation, post-exploitation, and detection — replicating methodology from <b>ICCCNT 2023</b> research.</div>
+          <div class="phase-body">Documented the full attack lifecycle — recon with Nmap, exploitation, and detection — based on <b>ICCCNT 2023</b> research.</div>
         </div>
       </div>
       <div class="case-foot">
-        <div class="paper-ref">Methodology replicated from <span class="accent">ICCCNT 2023 conference research</span></div>
-        <a class="case-link" href="https://github.com/harshiys" target="_blank" rel="noopener">→ View on GitHub</a>
+        <div class="paper-ref">Based on <span class="accent">ICCCNT 2023 conference research</span></div>
+        <a class="case-link" href="https://github.com/harshiys/CVE-2007-2447-Exploitation-SIEM-Detection-Lab" target="_blank" rel="noopener">→ View on GitHub</a>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="case-head">
+        <div>
+          <h3>Multi-Agent LLM Security System</h3>
+          <div class="ref">REF// AI-SEC-003 · B.Tech Group Project · Team of 4</div>
+        </div>
+        <span class="badge crit">AI Security</span>
+      </div>
+      <div class="phase-list">
+        <div class="phase">
+          <div class="phase-tag">Project</div>
+          <div class="phase-body">A layered framework for securing multi-agent LLM systems against supply-chain, identity, and prompt-injection threats.</div>
+        </div>
+        <div class="phase">
+          <div class="phase-tag">My Role</div>
+          <div class="phase-body">Built the cybersecurity trust chain for the pre-load model checkpoint, using <b>hashing</b>, <b>Ed25519 signatures</b> and a <b>deployment gate</b>.</div>
+        </div>
+      </div>
+      <div class="case-foot">
+        <div class="paper-ref">Group research project</div>
+        <a class="case-link" href="https://github.com/harshiys/AI-Security-BTP" target="_blank" rel="noopener">→ View on GitHub</a>
       </div>
     </div>
   </section>
@@ -343,25 +379,33 @@
     <div class="sec-head"><span class="sec-num">03</span><h3 class="sec-title">Track <span class="accent">Record</span></h3></div>
     <div class="stat-grid">
       <div class="stat-card">
-        <div class="big">Top 25%</div>
+        <div class="big">Top 3%</div>
         <div class="label">TryHackMe — global ranking</div>
-        <div class="fine">19 rooms completed · 5 badges across offensive security &amp; networking paths</div>
+        <div class="fine">87 rooms completed · 14 badges · Level 44</div>
       </div>
       <div class="stat-card">
-        <div class="big">309</div>
+        <div class="big">486</div>
         <div class="label">LeetCode problems solved</div>
-        <div class="fine">131 Easy / 157 Medium / 21 Hard · contest rating 1,381 · 54-day max streak · strong in DP, Hash Tables, Trees</div>
+        <div class="fine">168 Easy / 262 Medium / 56 Hard · contest rating 1,475 · 52-day max streak · 100 Days Badge 2026</div>
       </div>
       <div class="stat-card">
         <div class="big">Open Source</div>
         <div class="label">GitHub contributions</div>
-        <div class="fine">Documentation and codebase improvements across public repositories</div>
+        <div class="fine"><a href="https://github.com/imran-siddique/agent-governance/pull/3" target="_blank" rel="noopener">agent-governance</a> · <a href="https://github.com/or4cl3-ai-1/aion-nexus/pull/9" target="_blank" rel="noopener">aion-nexus</a> · <a href="https://github.com/shakirdmr/InvoiceGPT/pull/13" target="_blank" rel="noopener">InvoiceGPT</a> — documentation contributions</div>
       </div>
     </div>
   </section>
 
+  <section id="certificates">
+    <div class="sec-head"><span class="sec-num">04</span><h3 class="sec-title">Certificates</h3></div>
+    <div class="skill-groups">
+      <div class="skill-card"><h3>TryHackMe · Aug 2026</h3><div class="phase-body">Hacker Holidays: Byte Lotus<br>Credential ID THM-9NKU4QNAPE</div></div>
+      <div class="skill-card"><h3>Kaggle · Aug 2026</h3><div class="phase-body">Intro to Machine Learning</div></div>
+    </div>
+  </section>
+
   <section id="education">
-    <div class="sec-head"><span class="sec-num">04</span><h3 class="sec-title">Education</h3></div>
+    <div class="sec-head"><span class="sec-num">05</span><h3 class="sec-title">Education</h3></div>
     <div class="edu-row">
       <div>
         <h3>Indian Institute of Information Technology, Pune</h3>
@@ -378,7 +422,7 @@
         <a href="mailto:harshita.v.work@gmail.com">harshita.v.work@gmail.com</a>
         <a href="tel:+918630063248">+91-8630063248</a>
         <a href="https://github.com/harshiys" target="_blank" rel="noopener">GitHub</a>
-        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/harshita-verma18/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
       <div style="font-family:var(--mono); font-size:12px; color:var(--text-faint);">© 2026 Harshita Verma</div>
     </div>
@@ -391,9 +435,9 @@
     { p: true, text: 'whoami' },
     { out: 'harshita — B.Tech CSE @ IIIT Pune (2024–2028) · CGPA 8.05' },
     { p: true, text: 'cat focus.txt' },
-    { out: 'Active Directory security · SIEM detection engineering · offensive/defensive research' },
+    { out: 'Active Directory security · SIEM detection engineering · multi-agent LLM security' },
     { p: true, text: 'ls ./case-files' },
-    { out: 'ad-attack-defense-lab.md   cybersecurity-lab-simulation.md' },
+    { out: 'ad-attack-defense-lab.md   cve-2007-2447-lab.md   multi-agent-llm-security.md' },
     { p: true, text: 'status --current' },
     { crit: true, out: '[OPEN TO] internships, research collaboration, CTF teams' }
   ];
